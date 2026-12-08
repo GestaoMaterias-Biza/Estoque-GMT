@@ -1,0 +1,6 @@
+{
+  "name": "Gestão de Estoque Parado",
+  "description": "Análise de estoque conectado ao Google Drive e Google Sheets com filtro de itens parados há mais de 1 ano, agrupamento por 6 tipos de material, KPIs e exportação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
